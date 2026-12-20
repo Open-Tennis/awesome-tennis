@@ -11,6 +11,7 @@ list of awesome open-source tennis repos, datasets, and other cool stuff!
 
 ### Court detectors
 
+- [iroblesrazzaq/tennis-court-detector](https://github.com/iroblesrazzaq/tennis-court-detector) — Court homography, 16 named keypoints (including off-frame corners), and 11 court lines from a single camera. Line-map HRNet model, runs on CPU with ONNX; works on images and fixed-camera video.
 - [yastrebksv/TennisCourtDetector](https://github.com/yastrebksv/TennisCourtDetector) — Deep learning network for detecting tennis court
 - [gchlebus/tennis-court-detection](https://github.com/gchlebus/tennis-court-detection) — Fully automatic algorithm for tennis court line detection.
 
